@@ -1,6 +1,4 @@
-# SETU Police AI Platform — Enhanced UI
-
-A polished SIH-style prototype for police complaint intake and intelligence workflows.
+# SETU Unified Police And Citizen AI Platform 
 
 ## What's improved
 - Distinct, polished officer login with independent light/dark theme.
